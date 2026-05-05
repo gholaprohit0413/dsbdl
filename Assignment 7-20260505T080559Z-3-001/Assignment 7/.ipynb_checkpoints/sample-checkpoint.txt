@@ -1,0 +1,2 @@
+Text analytics is the process of converting unstructured text into meaningful data. 
+It involves tokenization, stemming, lemmatization, and other preprocessing steps.
